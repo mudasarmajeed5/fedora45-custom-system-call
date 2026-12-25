@@ -1,0 +1,10 @@
+--- a/include/linux/syscalls.h
++++ b/include/linux/syscalls.h
+@@ -1329,4 +1329,7 @@
+ 		int __user *optlen);
+ int __sys_setsockopt(int fd, int level, int optname, char __user *optval,
+ 		int optlen);
++
++struct family_usage_info;
++asmlinkage long sys_family_usage(pid_t pid, struct family_usage_info __user *info);
+ #endif

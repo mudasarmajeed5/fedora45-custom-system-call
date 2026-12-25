@@ -1,0 +1,7 @@
+--- a/kernel/Makefile
++++ b/kernel/Makefile
+@@ -207,3 +207,4 @@
+ 	$(call filechk,kheaders_md5sum)
+ 
+ clean-files := kheaders.md5 kheaders-srclist kheaders-objlist
++obj-y += family_usage.o
