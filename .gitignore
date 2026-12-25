@@ -1,2 +1,5 @@
 .vercel
 .env*
+/family_test
+/famgui
+/family_nr.txt
